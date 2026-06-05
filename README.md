@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Nidhi Yadav 👋
 
-<!--
-**sy6896434-sketch/sy6896434-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student
 
-Here are some ideas to get you started:
+📊 Interested in Data Analytics, Artificial Intelligence and Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python, SQL and Data Analysis
+
+## Skills
+- Python
+- SQL
+- Excel
+- Power BI
+- Git & GitHub
+
+## Projects
+🔹 Truth-AI
+
+🔹 Data Analytics Projects
+
+## Connect With Me
+🔗 LinkedIn: [https://www.linkedin.com/in/YOUR-LINKEDIN-ID](https://www.linkedin.com/in/nidhi-yadav-9a5a0726b)
+
+📧 Email: sy6896434@gmail.com
